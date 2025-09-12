@@ -1,41 +1,4 @@
-# Convenience Store Inventory Management Program
-
-This project is a **convenience store inventory management system** developed to efficiently manage and process inventory data. It utilizes **XML, XSD, and XSLT** to store and display product information in XML format.
-
-## Key Features
-
-*   **Comprehensive Product Display:** Lists all products, sorted by ID in descending order.
-*   **Category-based Classification:** Organizes and displays products by category.
-*   **Discounted Product Filtering:** Filters and shows currently discounted items.
-*   **Expiration Date Management:** Manages products nearing their expiration date and displays warnings.
-
-## Technologies Used
-
-*   **XML:** Used for structuring and storing product information.
-*   **XSD:** Defines the structure and data types of XML documents for data validation.
-*   **XSLT:** Transforms XML data into various display formats (e.g., HTML) for different features.
-
-
-# Convenience Store Inventory Management Program
-
-This project is a **convenience store inventory management system** developed to efficiently manage and process inventory data. It utilizes **XML, XSD, and XSLT** to store and display product information in XML format.
-
-## Key Features
-
-*   **Comprehensive Product Display:** Lists all products, sorted by ID in descending order.
-*   **Category-based Classification:** Organizes and displays products by category.
-*   **Discounted Product Filtering:** Filters and shows currently discounted items.
-*   **Expiration Date Management:** Manages products nearing their expiration date and displays warnings.
-
-## Technologies Used
-
-*   **XML:** Used for structuring and storing product information.
-*   **XSD:** Defines the structure and data types of XML documents for data validation.
-*   **XSLT:** Transforms XML data into various display formats (e.g., HTML) for different features.
-
----
-
-# 편의점 재고관리 프로그램
+# 🛒 편의점 재고관리 프로그램
 Daegu Catholic University
 박성원 | 류동영
 
@@ -245,6 +208,44 @@ substring + concat + number 함수 사용하여 날짜 계산 처리 |
 - [HTML 태그 요약](https://miaow-miaow.tistory.com/84)
 - 수업 강의자료 및 교재
 
+--- 
+
+# Convenience Store Inventory Management Program
+
+This project is a **convenience store inventory management system** developed to efficiently manage and process inventory data. It utilizes **XML, XSD, and XSLT** to store and display product information in XML format.
+
+## Key Features
+
+*   **Comprehensive Product Display:** Lists all products, sorted by ID in descending order.
+*   **Category-based Classification:** Organizes and displays products by category.
+*   **Discounted Product Filtering:** Filters and shows currently discounted items.
+*   **Expiration Date Management:** Manages products nearing their expiration date and displays warnings.
+
+## Technologies Used
+
+*   **XML:** Used for structuring and storing product information.
+*   **XSD:** Defines the structure and data types of XML documents for data validation.
+*   **XSLT:** Transforms XML data into various display formats (e.g., HTML) for different features.
+
+
+# Convenience Store Inventory Management Program
+
+This project is a **convenience store inventory management system** developed to efficiently manage and process inventory data. It utilizes **XML, XSD, and XSLT** to store and display product information in XML format.
+
+## Key Features
+
+*   **Comprehensive Product Display:** Lists all products, sorted by ID in descending order.
+*   **Category-based Classification:** Organizes and displays products by category.
+*   **Discounted Product Filtering:** Filters and shows currently discounted items.
+*   **Expiration Date Management:** Manages products nearing their expiration date and displays warnings.
+
+## Technologies Used
+
+*   **XML:** Used for structuring and storing product information.
+*   **XSD:** Defines the structure and data types of XML documents for data validation.
+*   **XSLT:** Transforms XML data into various display formats (e.g., HTML) for different features.
+
+---
 
 
      
